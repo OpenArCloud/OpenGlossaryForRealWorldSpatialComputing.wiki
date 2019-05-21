@@ -1,0 +1,1 @@
+A type of mental representation which serves an individual to acquire, code, store, recall, and decode information about the relative locations and attributes of phenomena in their everyday or metaphorical spatial environment. [[source](https://en.wikipedia.org/wiki/Cognitive_map)]
