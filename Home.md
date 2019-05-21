@@ -45,7 +45,7 @@
 
 [[Digital Twin]]
 
-[[Enabled Landscape]](https://venturebeat.com/2018/06/19/the-enabled-landscape-is-the-future-of-augmented-reality/)
+[[Enabled Landscape]]
 
 [[Internet of Places]]
 
