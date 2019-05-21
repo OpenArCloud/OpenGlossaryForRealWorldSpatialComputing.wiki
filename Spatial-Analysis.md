@@ -1,0 +1,1 @@
+Includes any of the formal techniques which study entities using their topological, geometric, or geographic properties. [[source](https://en.wikipedia.org/wiki/Spatial_analysis)]
