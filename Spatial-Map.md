@@ -1,0 +1,1 @@
+A data structure representing the physical structures contained in a real space and the spatial relationships between them. Usually in the form of a three-dimensional point cloud or a three-dimensional mesh. (as defined by OARC)
