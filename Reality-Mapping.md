@@ -1,0 +1,1 @@
+The process of combining Spatial Maps and Semantic Scene Understanding into an indexed data collection. See Reality Graph (as defined by OARC)
