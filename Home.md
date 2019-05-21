@@ -123,65 +123,69 @@ In addition to terms (don't know who submitted them) under the section heading "
 
 -	In Digital Life (IDL)
 
-[[Composed Scene]]: A composed scene is produced by a system of sensors, displays, and interfaces that creates a perception of reality where augmentations are integrated into the real world.
-
-In an augmented reality system a composed scene is a manifestation of a real-world environment and one or more rendered digital assets. It does not necessarily involve 3D objects or even visual rendering.
-The acquisition of the user (or device) ’s current pose is required to align the composed scene to the user’s perspective.
-Examples of composed scenes with visual rendering (AR in camera view) include a smartphone application that presents a visualisation through the handheld video display, or a webcam-based system where the real object and augmentation are displayed on a PC monitor.
-Note: A composed scene is different from the terminology used in 3D modeling, where the 3D scene simply describes camera angle and lighting but is often divorced entirely from a real-world environment.
+[[Composed Scene]]
 
 [[Visual localization]] (as another sub-term in the broader "Localization" section)
 
-[[Indoor]]- could define it as a spatial volume that is characterized by planar surfaces without texture (but that would not work for a mine shaft), also, for indoors we can generalize about some cellular and satellite services (GPS) not being consistently available? Semantically, having a roof above you that obstructs access to satellites (eg., in a mine shaft, in a train station, under surface of a body of water)
+[[Indoor]]
 
-[[Indoor Localization]] - The user’s AR device cannot rely exclusively or consistently on GPS for position and so there are other methods for localization. 
+[[Indoor Localization]]
 
-[[Outdoor]] - a space which can be private or public (shared, multipurpose) and which can use cellular and satellite services (GPS) consistently (except where not available). Does it make sense to define 
+[[Outdoor]]
 
 [[Urban Canyon]] (as a subtype of both indoor and outdoor types of spaces)
 
-[[Private Digital Model]] - this is a case in which the spatial index or model is not public (indoors a home or a factory floor)
+[[Private Digital Model]]
 
-[[Visual Inertial Odometry]]: Visual Odometry means estimating the 3D pose (translation + orientation) of a moving camera relative to its starting position, using visual features.
+[[Visual Inertial Odometry (VIO)]] _(linked to the page already listed above)_
 
-[[Scene Parsing]]: [ Definition Needed. Is this different from scene segmentation?]
+[[Scene Parsing]] _(Is this different from scene segmentation?)_
 
-[[Real World Target]]: _This typically refers to a real object that exists in the physical world and on or near which a digital object can be placed in the space using the target as positional placement._ 
+[[Real World Target]]
 
 [[Edge Computing]]
 
-[[Decentralized or distributed spatial index]] _(are they different and if so, how?)_
+[[Decentralized or distributed spatial index]] _(Are they different and if so, how?)_
 
 [[Decentralized or distributed processing, data storage]]
 
-[[Spatial History or Spatial Memory]] refers to tracking what was there in the real world before
+[[Spatial History or Spatial Memory]]
 
 [[Geospatial Anchors]] _(should be with Spatial Anchors section in Michael's list)_
 
 [[Geographic coverage]] (e.g., of a network for connectivity)
 
-[[Bandwidth]] (as in for connectivity) should be somehow related to latency (on which there is a lot to say)
+[[Bandwidth]] _(as in for connectivity) should be somehow related to latency (on which there is a lot to say)_
 
-These proposed definitions for "Semantic segmentation" and "Scene segmentation" are currently in WG1 chapter draft (sources for these are cited there). I just pasted them in here:
--	Semantic segmentation is a process performed on images to recognize and understand the image’s content at the pixel-level. (CP: doesn’t define what the terms “recognize” and “understand” mean)
--	
--	The definition of Scene segmentation is the task of splitting a scene into its various object components.
+[[Semantic segmentation]] _(From WG1 draft)_ 
+is a process performed on images to recognize and understand the image’s content at the pixel-level. (CP: doesn’t define what the terms “recognize” and “understand” mean)
 
-[[Outside-in tracking]]: using external cameras or sensors to detect motion and track positioning. This method offers more precision tracking, but a drawback is the external sensors lower the portability. Example: HTC Vive
+[[Scene segmentation]] _(From WG1 draft)
+The task of splitting a scene into its various object components.
+
+[[Outside-in tracking]]
+using external cameras or sensors to detect motion and track positioning. This method offers more precision tracking, but a drawback is the external sensors lower the portability. Example: HTC Vive
  
-[[Inside-out tracking]]: uses cameras or sensors located within the device itself to track its position in the real world space. This method requires more hardware in the AR device, but offers more portability. Example – Microsoft HoloLens
+[[Inside-out tracking]]
+Uses cameras or sensors located within the device itself to track its position in the real world space. This method requires more hardware in the AR device, but offers more portability. Example – Microsoft HoloLens
  
-[[Breaking immersion]]: when the sense of realism has been broken; in AR this is usually by an object behaving in a way that does not match our expectations.
+[[Breaking immersion]]
+When the sense of realism has been broken; in AR this is usually by an object behaving in a way that does not match our expectations.
  
-[[Placing]]: when the tracking of a digital object is fixed, or anchored, to a certain point in the real world.
+[[Placing]]
+When the tracking of a digital object is fixed, or anchored, to a certain point in the real world.
  
-[[Scaling]]: when a placed AR object changes size and/or dimension relative to the AR device's position. For example, when a user moves away or towards an AR object, it feels like the object is getting larger or smaller depending on the distance of the phone in relation to the object. AR objects further away from the phone look smaller and objects that are closer look larger. This should mimic the depth perception of human eyes.
+[[Scaling]]
+When a placed AR object changes size and/or dimension relative to the AR device's position. For example, when a user moves away or towards an AR object, it feels like the object is getting larger or smaller depending on the distance of the phone in relation to the object. AR objects further away from the phone look smaller and objects that are closer look larger. This should mimic the depth perception of human eyes.
  
-[[Feature points]]: Visually distinct features in the environment, like the edge of a chair, a light switch on a wall, the corner of a table, or any other object that will stay visible and in the same consistent location during an AR experience
+[[Feature points]]
+Visually distinct features in the environment, like the edge of a chair, a light switch on a wall, the corner of a table, or any other object that will stay visible and in the same consistent location during an AR experience
  
-[[Pose / GeoPose]]:  the position and orientation of any object in relation to the world around it. Everything has its own unique pose, from the AR device to the augmented 3D asset that is seen on the display.
+[[Pose / GeoPose]]
+The position and orientation of any object in relation to the world around it. Everything has its own unique pose, from the AR device to the augmented 3D asset that is seen on the display.
  
-[[Occlusion]]: when one object (3D or real world) blocks another object from a user’s field of view or camera perspective
+[[Occlusion]]
+When one object (3D or real world) blocks another object from a user’s field of view or camera perspective
  
 [[Spatial mapping]]
 The ability to create a 3D map of the environment and helps establish where assets can be placed.
@@ -225,25 +229,22 @@ Refers to automatically aligning. Or referring to a guide.
 - Snap to guide ( a table is entered in the middle of a rug)
 
 [[Guides]]:
-Cage:  A 3D boundary that references the volume, scale and shape of something
-Shadow: Represents proximity and how far or close something is.
-Guide: Lines or cues that reprints alignment and proximity.
-Gizmo: A visual indicator for movement rotation or scale – useful for when
-            A user can only do a single action.
-Parameter: A reference to the degree and value of change.
+- Cage: A 3D boundary that references the volume, scale and shape of something
+- Shadow: Represents proximity and how far or close something is.
+- Guide: Lines or cues that reprints alignment and proximity.
+- Gizmo: A visual indicator for movement rotation or scale – useful for when a user can only do a single action.
+- Parameter: A reference to the degree and value of change.
 
 [[Spatial Sound/Audio]]
 When objects are out of our line of sight, one of the ways that we can perceive what's going on around us is through sound. Given that  are hologram objects made of light and sometimes sound, the sound component helps ground holograms making them more believable and creating a more immersive experience.
 By analysing how sound reaches both our ears, our brain determines the distance and direction of the object emitting the sound. An HRTF (or Head Related Transfer Function) simulates this interaction by modelling the spectral response that characterises how an ear receives sound from a point in space. The spatial audio engine uses personalised HRTFs to expand the mixed reality experience, and simulate sounds that are coming from various directions and distances.
 
 [[Black Mirror Scenario]]
-the morality tales of Black Mirror tend to shine a light on the darker corners of technology and the sociological risks hidden therein. How can we 
-prevent a future which seems to be taken Straight out of the. Netflix Science Fiction show Black Mirror we don't want to wake up and find ourselves in an Spatial Web nightmare.
-Thin line to walk 
-will we find our AR devices that could benefit from real time visual censoring of content in live video streams.
+The morality tales of Black Mirror tend to shine a light on the darker corners of technology and the sociological risks hidden therein. How can we prevent a future which seems to be taken Straight out of the. Netflix Science Fiction show Black Mirror we don't want to wake up and find ourselves in an Spatial Web nightmare.
+Thin line to walk will we find our AR devices that could benefit from real time visual censoring of content in live video streams.
 
-[[Hyper Reality]] 
-In its original context, hyperreality has connotations of a dystopian future - one in which we crave reality, but in the attempt to achieve it,  we fabricate a false version and consume that as real instead ( by French sociologist Jean Baudrillard and further explored by Italian Author Umberto Eco)
+[[Hyper Reality]]
+In its original context, hyperreality has connotations of a dystopian future - one in which we crave reality, but in the attempt to achieve it,  we fabricate a false version and consume that as real instead (by French sociologist Jean Baudrillard and further explored by Italian Author Umberto Eco)
 
 [[Eye Tracking]]
 Eye Tracking is the measurement of eye activity. While there are many different types of non-intrusive eye trackers, they generally include two common components: a light source and a camera. The light source is directed towards the eye. The camera tracks the reflection of the light source along with visible ocular features such as the pupi. This data is used to extrapolate the rotation of the eye and ultimately the direction of gaze.
@@ -254,14 +255,17 @@ Facial tracking is a computer vision technology designed to obtain data from sti
 [[3D reconstruction]]
 The process of capturing the shape and appearance of real objects. This process can be accomplished either by active or passive methods.If the model is allowed to change its shape in time, this is referred to as non-rigid or spatio-temporal reconstruction
 
-[[Autonomous vehicles]] are vehicles capable of sensing their environment and navigating without human input.
+[[Autonomous vehicles]]
+Vehicles capable of sensing their environment and navigating without human input.
 
-[[Accessible design]] allows users of all abilities to navigate, understand, and use your UI successfully.
+[[Accessible design]]
+Allows users of all abilities to navigate, understand, and use your UI successfully.
 
-[[Accessibility ]]provides access to a system or experience to all people, regardless of disability type or severity of impairment.  When necessary, modifications should be considered to accommodate all major categories of disabilities: visual, hearing, motor, cognitive and emotional.
+[[Accessibility ]]
+Provides access to a system or experience to all people, regardless of disability type or severity of impairment.  When necessary, modifications should be considered to accommodate all major categories of disabilities: visual, hearing, motor, cognitive and emotional.
 
 [[Barrier]] _(needs to be paraphrased)_
-Disablility Barriers
+Disability Barriers
 The social model of disability suggests disability is caused by the way society is organized, rather than by a person’s impairment. This model suggests barriers in society are created by ableism. When barriers are removed, people with disabilities can be independent and equal in society.
 There are three main types of barriers:[5]
 
