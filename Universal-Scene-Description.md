@@ -1,0 +1,1 @@
+An efficient, scalable system for authoring, reading, and streaming time-sampled scene description for interchange between graphics applications. [[source](http://graphics.pixar.com/usd/docs/index.html)]
