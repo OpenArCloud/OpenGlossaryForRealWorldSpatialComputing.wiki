@@ -94,10 +94,13 @@ like, “the group will try to create:”
 - Manifesto
 - Prototype
 
-## 2. Other Sources for terms
+## 2. Other sources for terms
 
 [[Sources for terms about AR from 2010-2014|AR Word Clouds]]
 
+Existing glossaries published with a "VR angle":
+- https://imm3rsive.com/en/glossary/
+- http://www.vrglossary.org/
 
 ## 3. Terms to Be Reviewed/Placed by Glossary editors in Appropriate Category:
 
