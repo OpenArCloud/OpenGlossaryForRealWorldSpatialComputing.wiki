@@ -36,7 +36,7 @@
 
 [[Universal Scene Description|Universal Scene Description]]
 
-# Terms that are sometimes used synonymously when referring to AR Cloud
+# B. Terms that are sometimes used synonymously when referring to AR Cloud
 [[Cloud AR]]
 
 [[Cyberspace]]
