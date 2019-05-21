@@ -1,0 +1,1 @@
+The user’s AR device cannot rely exclusively or consistently on GPS for position and so there are other methods for localization. 
