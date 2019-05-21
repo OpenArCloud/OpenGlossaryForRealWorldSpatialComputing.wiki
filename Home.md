@@ -38,25 +38,44 @@
 
 # Terms that are sometimes used synonymously when referring to AR Cloud
 [[Cloud AR]]
+
 [[Cyberspace]]
+
 [[Digital Reality/Reality]]
+
 [[Digital Twin]]
+
 [[Enabled Landscape]](https://venturebeat.com/2018/06/19/the-enabled-landscape-is-the-future-of-augmented-reality/)
+
 [[Internet of Places]]
+
 [[Magicverse]]
+
 [[Matrix]]
+
 [[Metaverse]]
+
 [[MirrorVerse]]
+
 [[MirrorWorld]]
+
 [[Multiverse]]
+
 [[Real World Spatial Computing]]
+
 [[Spatial Computing]]
+
 [[Spatial Web]]
+
 [[Superverse]]
+
 [[Web 3.0.]]
 
 # C. Related terminology that describes or relates to elements in the cloud
 [[Geo Spatial Pose]]
+
 [[Pose]]
+
 [[Position]]
+
 [[State]]
