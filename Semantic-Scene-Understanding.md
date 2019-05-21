@@ -1,0 +1,1 @@
+Scene understanding, in contrast to object recognition, attempts to analyze objects in context with respect to the 3D structure of the scene, its layout, and the spatial, functional, and semantic relationships between objects. [[source](https://ps.is.tue.mpg.de/research_fields/semantic-scene-understanding)]
