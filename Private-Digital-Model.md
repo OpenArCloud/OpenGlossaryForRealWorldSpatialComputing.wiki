@@ -1,0 +1,1 @@
+this is a case in which the spatial index or model is not public (indoors a home or a factory floor)
