@@ -1,0 +1,1 @@
+A real object or a marker is a feature or artefact in the real world that is used to anchor an augmentation in a composed scene. This includes natural features such as buildings and landmarks, artefacts such as posters, book covers or pictures, and markers such as barcodes, 2d matrix codes and other machine readable patterns. 
