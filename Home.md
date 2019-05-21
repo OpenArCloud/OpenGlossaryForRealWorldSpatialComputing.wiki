@@ -82,7 +82,7 @@
 
 # MISC TERMS: 
 
-# 1.	terms related to goals:   
+## 1.	terms related to goals:   
 like, “the group will try to create:”
 
 - policies
@@ -94,7 +94,8 @@ like, “the group will try to create:”
 - Manifesto
 - Prototype
 
-## 2. Sources for terms about AR (not exclusively on AR Cloud)
+## 2. Sources for terms about AR (not exclusively on AR Cloud) from 2010
+[[AR-Sources 2010]]
 
 In 2010 a group of ~50 people convened to discuss activities towards open and interoperable AR and brainstormed a set of AR “word clouds” (terms that were/are thematically related in AR). 
 
