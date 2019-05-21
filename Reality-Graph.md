@@ -1,0 +1,1 @@
+A graph data structure, in which the state and positions of objects and the geometric and semantic relationships between those objects located in reality are described. (as defined by OARC)
