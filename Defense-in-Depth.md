@@ -1,0 +1,1 @@
+A layered approach to security that uses people, technology and procedures to protect a network.
