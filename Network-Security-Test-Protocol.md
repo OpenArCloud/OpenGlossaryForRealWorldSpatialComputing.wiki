@@ -1,0 +1,1 @@
+Formal outline of requirements, activities, resources, documentation and schedules to be completed in the process of testing a network's security and vulnerabilities.
