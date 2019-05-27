@@ -1,0 +1,1 @@
+A series of documented processes that are used to define policies and procedures around the implementation and ongoing management of information security controls in an enterprise environment. (source: Wikipedia)
