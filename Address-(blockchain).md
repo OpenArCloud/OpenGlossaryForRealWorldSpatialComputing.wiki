@@ -1,0 +1,1 @@
+Used to receive and send transactions on a blockchain network. It contains a string of alphanumeric characters, but can also be represented as a scannable QR code.
