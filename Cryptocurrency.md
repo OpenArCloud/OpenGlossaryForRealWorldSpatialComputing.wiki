@@ -1,0 +1,1 @@
+A digital store of monetary value, the primary use of which is for buying and selling goods, services, or property, such as with bitcoin or litecoin
