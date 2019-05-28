@@ -1,0 +1,1 @@
+A private key is a string of data that shows you have access to bitcoins in a specific wallet. Private keys can be thought of as a password
