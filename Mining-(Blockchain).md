@@ -1,0 +1,1 @@
+The process of generating correct proofs in order to add a block to a blockchain
