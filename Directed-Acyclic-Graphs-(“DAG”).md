@@ -1,0 +1,1 @@
+a form of consensus that doesn’t use the blockchain data structure and validates transactions mostly asynchronously
