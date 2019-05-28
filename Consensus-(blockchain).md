@@ -1,0 +1,1 @@
+Where a blockchain network has agreed upon the order and contents of chain of past blocks, and agrees to the content of the next block to be added.
