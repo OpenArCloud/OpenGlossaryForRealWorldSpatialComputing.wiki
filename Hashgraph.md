@@ -1,0 +1,1 @@
+a consensus algorithm where nodes share their known transactions with other nodes at random so eventually all the transactions are gossiped around to all of the nodes
