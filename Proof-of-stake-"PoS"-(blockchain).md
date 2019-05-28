@@ -1,0 +1,1 @@
+A consensus algorithm that chooses the computer (“validator” or “minter”) that can add a block to the blockchain based on criteria that includes coin age and the value of the invested economic stake in the network.  The miners stake their tokens to “bet” on which blocks are valid; if a minter bets on the wrong set of transactions, then they lose their stake.
