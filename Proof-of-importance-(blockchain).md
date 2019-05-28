@@ -1,0 +1,1 @@
+Similar consensus algorithm to Proof of Stake, but with more variables included in the choice mechanism (the “importance score”), including transaction volume and node relationships of the staking validator.
