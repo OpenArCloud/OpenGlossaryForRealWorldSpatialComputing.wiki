@@ -1,0 +1,1 @@
+A cryptographic key for secure messages that can be obtained and used by anyone to encrypt their message intended for public-key-holding recipient, such that the encrypted messages can be deciphered only by using a second key that is known only to the recipient (the private key).
