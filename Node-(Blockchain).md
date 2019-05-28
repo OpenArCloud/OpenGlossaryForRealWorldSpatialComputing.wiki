@@ -1,0 +1,1 @@
+A computer that possesses a copy of the blockchain and is working to maintain it.  The node may or may not be an active miner/validator of the blockchain.
