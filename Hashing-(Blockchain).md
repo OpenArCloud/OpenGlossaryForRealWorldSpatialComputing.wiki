@@ -1,0 +1,1 @@
+A cryptography tool that turns any input into a string of characters that serves as a virtually un-forgeable digital fingerprint of the data, called a hash.
