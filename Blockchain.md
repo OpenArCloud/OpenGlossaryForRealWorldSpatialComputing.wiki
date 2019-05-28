@@ -1,0 +1,1 @@
+Another name for a cryptographically-secure distributed ledger, its name is derived from the series of validated and chronologically ordered blocks, where each new block is cryptographically linked to the previous block, creating a chain of validated transactions that are agreed upon across the network.
