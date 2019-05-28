@@ -1,0 +1,1 @@
+A computer algorithm that ensures that the next block in a blockchain is fully validated and secured.
