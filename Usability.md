@@ -1,0 +1,1 @@
+Usability is part of the brader term “user experience” and refers to the ease of access and/or use of a product or website. The official ISO 9241-11 definition of usability is. “The extent to which a product can be used by specified users to achieve specified goals effectiveness, efficiencx and satisfaction in a specified context of use.”
