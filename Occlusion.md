@@ -1,0 +1,1 @@
+When one object (3D or real world) blocks another object from a user’s field of view or camera perspective
