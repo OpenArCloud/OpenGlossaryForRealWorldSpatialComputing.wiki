@@ -1,46 +1,27 @@
 # A.	Draft Definitions of terms used in this report
 
 [[AR Cloud|AR Cloud]]
-
 [[Augmentation|Augmentation]]
-
-[[Open AR Cloud|Open AR Cloud]]
-
-[[Localization|Localization]]
-
-[[Digital Thread|Digital Thread]]
-
-[[Digital Transformation|Digital Transformation]]
-
-[[Industry 4.0|Industry 4.0]]
-
-[[Reality|Reality]]
-
-[[Real Object|Real Object]]
-
-[[Spatial Mapping|Spatial Mapping]]
-
-[[Spatial Map|Spatial Map]]
-
-[[Semantic Network (Graph)|Semantic Network (Graph)]]
-
-[[Semantic Scene Understanding|Semantic Scene Understanding]]
-
-[[Reality Mapping|Reality Mapping]]
-
-[[Reality Graph|Reality Graph]]
-
 [[Cognitive Map|Cognitive Map]]
-
+[[Coordinate Reference Systems (CRS)|Coordinate Reference Systems (CRS)]]
+[[Digital Thread|Digital Thread]]
+[[Digital Transformation|Digital Transformation]]
+[[Industry 4.0|Industry 4.0]]
+[[Localization|Localization]]
+[[Open AR Cloud|Open AR Cloud]]
+[[Real Object|Real Object]]
+[[Reality Graph|Reality Graph]]
+[[Reality Mapping|Reality Mapping]]
+[[Reality|Reality]]
+[[Semantic Network (Graph)|Semantic Network (Graph)]]
+[[Semantic Scene Understanding|Semantic Scene Understanding]]
 [[Spatial Analysis|Spatial Analysis]]
-
 [[Spatial Index|Spatial Index]]
-
+[[Spatial Map|Spatial Map]]
+[[Spatial Mapping|Spatial Mapping]]
+[[Universal Scene Description|Universal Scene Description]]
 [[Visual Inertial Odometry (VIO)|Visual Inertial Odometry (VIO)]]
 
-[[Universal Scene Description|Universal Scene Description]]
-
-[[Coordinate Reference Systems (CRS)|Coordinate Reference Systems (CRS)]]
 
 # B. Terms that are sometimes used synonymously when referring to AR Cloud
 [[Cloud AR]]
