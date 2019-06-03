@@ -1,0 +1,1 @@
+Billboarding is a behavioral concept that can be applied to objects in mixed reality. Objects with billboarding always orient themselves to face the user, but can rotate freely in the user's environment. [ from Microsoft Hololens Documentation ]
