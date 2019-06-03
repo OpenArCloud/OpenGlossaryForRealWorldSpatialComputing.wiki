@@ -1,0 +1,1 @@
+The process that allows the AR device to estimate the environment's current lighting conditions for sharing AR assets appropriately
