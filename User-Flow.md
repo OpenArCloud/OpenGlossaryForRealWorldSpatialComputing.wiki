@@ -1,0 +1,1 @@
+A user flow is a series of steps a user takes to achieve a meaningful goal.
