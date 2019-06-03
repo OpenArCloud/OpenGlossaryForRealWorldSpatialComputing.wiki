@@ -1,0 +1,1 @@
+Personas are fictional characters, which you create based upon your research (user research) in order to represent the different user types that might be used in a similar way. Personas can support achieving the goal of creating a good user experience for the target user group.
