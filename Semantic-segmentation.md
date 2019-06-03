@@ -1,0 +1,1 @@
+Semantic segmentation is a process performed on images to recognize and understand the image’s content at the pixel-level.
