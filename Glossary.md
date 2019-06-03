@@ -194,89 +194,44 @@ Users will need methods for filtering what they want to see follow or avoid in t
 [[Digital Twin]]
 
 [[Snapping]]
-Refers to automatically aligning. Or referring to a guide.
-- Snap to object ( a couch fits evenly next to the edge of a table)
-- Snap to environment ( a couch sits even on top of a rug)
-- Snap to guide ( a table is entered in the middle of a rug)
 
 [[Guides]]:
-- Cage: A 3D boundary that references the volume, scale and shape of something
-- Shadow: Represents proximity and how far or close something is.
-- Guide: Lines or cues that reprints alignment and proximity.
-- Gizmo: A visual indicator for movement rotation or scale – useful for when a user can only do a single action.
-- Parameter: A reference to the degree and value of change.
 
 [[Spatial Sound/Audio]]
-When objects are out of our line of sight, one of the ways that we can perceive what's going on around us is through sound. Given that  are hologram objects made of light and sometimes sound, the sound component helps ground holograms making them more believable and creating a more immersive experience.
-By analysing how sound reaches both our ears, our brain determines the distance and direction of the object emitting the sound. An HRTF (or Head Related Transfer Function) simulates this interaction by modelling the spectral response that characterises how an ear receives sound from a point in space. The spatial audio engine uses personalised HRTFs to expand the mixed reality experience, and simulate sounds that are coming from various directions and distances.
 
 [[Black Mirror Scenario]]
-The morality tales of Black Mirror tend to shine a light on the darker corners of technology and the sociological risks hidden therein. How can we prevent a future which seems to be taken Straight out of the. Netflix Science Fiction show Black Mirror we don't want to wake up and find ourselves in an Spatial Web nightmare.
-Thin line to walk will we find our AR devices that could benefit from real time visual censoring of content in live video streams.
 
 [[Hyper Reality]]
-In its original context, hyperreality has connotations of a dystopian future - one in which we crave reality, but in the attempt to achieve it,  we fabricate a false version and consume that as real instead (by French sociologist Jean Baudrillard and further explored by Italian Author Umberto Eco)
 
 [[Eye Tracking]]
-Eye Tracking is the measurement of eye activity. While there are many different types of non-intrusive eye trackers, they generally include two common components: a light source and a camera. The light source is directed towards the eye. The camera tracks the reflection of the light source along with visible ocular features such as the pupi. This data is used to extrapolate the rotation of the eye and ultimately the direction of gaze.
 
 [[Facial Tracking]]
-Facial tracking is a computer vision technology designed to obtain data from still images and video sequences by tracking certain facial features in real-time. While this technology has been used in motion capturing using facial markers, currently it is widely implemented in augmented reality (AR) experiences using a marker less mode. For example, face tracking can be used to perceive head poses and facial expressions, rendering the information obtained to an application that applies specific face filters. A camera is used to map and track facial landmarks in real-time.
 
 [[3D reconstruction]]
-The process of capturing the shape and appearance of real objects. This process can be accomplished either by active or passive methods.If the model is allowed to change its shape in time, this is referred to as non-rigid or spatio-temporal reconstruction
 
 [[Autonomous vehicles]]
-Vehicles capable of sensing their environment and navigating without human input.
 
 [[Accessible design]]
-Allows users of all abilities to navigate, understand, and use your UI successfully.
 
 [[Accessibility ]]
-Provides access to a system or experience to all people, regardless of disability type or severity of impairment.  When necessary, modifications should be considered to accommodate all major categories of disabilities: visual, hearing, motor, cognitive and emotional.
 
-[[Barrier]] _(needs to be paraphrased)_
-Disability Barriers
-The social model of disability suggests disability is caused by the way society is organized, rather than by a person’s impairment. This model suggests barriers in society are created by ableism. When barriers are removed, people with disabilities can be independent and equal in society.
-There are three main types of barriers:[5]
-
-[[Attitudinal barriers]]
-are created by people who see only disability when associating with people with disabilities in some way. These attitudinal barriers can be witnessed through bullying, discrimination, and fear. These barriers include low expectations of people with disabilities. These barriers contribute to all other barriers.[5][6][7] Attitudes towards people with disabilities in low and middle-income countries can be even more extreme.[8]
-
-[[Environmental barriers]] 
-inaccessible environments, natural or built, create disability by creating barriers to inclusion.
-
-[[Institutional barriers]]
-include many laws, policies, practices, or strategies that discriminate against people with disabilities. For example, a study of five Southeast Asian countries found that electoral laws do not specially protect the political rights of persons with disabilities, while ‘some banks do not allow visually disabled people to open accounts, and HIV testing centers often refuse to accept sign language interpreters due to confidentiality policies’.[9] Restrictive laws exist in some countries, particularly affecting people with intellectual or psychosocial disabilities.[10]
-Other barriers include: internalised barriers (low expectations of people with disabilities can undermine their confidence and aspirations), inadequate data and statistics, lack of participation and consultation of disabled people.
+[[Barrier]]
 
 [[Billboarding]]
-is a behavioral concept that can be applied to objects in mixed reality. Objects with billboarding always orient themselves to face the user, by can rotating freely in the user's environment.  [ from Microsoft Hololens Documentation ] 
 
 [[Constructivism]] 
-is basically a theory -- based on observation and scientific study -- about how people learn. It says that people construct their own understanding and knowledge of the world, through experiencing things and reflecting on those experiences.
 
 [[Contextual inquiry]] 
-is an interview method used to obtain information about the context of a given use case. The practice is to engage with users while they work naturally in their environment. Much can be observed about the user, both intended and unintended who may be affected by the augmentation, as well as physical characteristic and qualities of the environment itself.  
 
 [[The Curb-Cut Effect]]
-Laws and programs designed to benefit vulnerable groups, such as the disabled or people of color, often end up benefiting all of society.
-(more info [https://ssir.org/articles/entry/the_curb_cut_effect](https://ssir.org/articles/entry/the_curb_cut_effect))
-The lessons learned from the Curb-Cut Effect are invaluable for the future of immersive technologies. By prioritising accessibility in this generation of AR, developers and creatives alike can ensure that those concepts are firmly rooted in the medium pushing forward.
 
 [[Disability]]
-The ADA defines a person with a disability as a person who has a physical or mental impairment that substantially limits one or more major life activity. This includes people who have a record of such an impairment, even if they do not currently have a disability. It also includes individuals who do not have a disability but are regarded as having a disability. The ADA also makes it unlawful to discriminate against a person based on that person’s association with a person with a disability. 
-[https://adata.org/faq/what-definition-disability-under-ada](https://adata.org/faq/what-definition-disability-under-ada)
 
 [[Embodiment]]
-A tangible or visible form of an idea, quality, or feeling
-(Oxford Dictionary)
 
 [[Fiducial marker]]
-used as a fixed standard of reference for comparison or measurement
 
 [[Haptic]]
-The use of technology that stimulates the senses of touch and motion, especially to reproduce in remote operation or computer simulation the sensations that would be felt by a user interacting directly with physical objects.
 
 [[Human Factors]]
 deal with trying to successfully engineer a system with the user and their needs in mind. The Human Factors and Ergonomics Society defines Human Factors as a “scientific discipline concerned with the understanding of interactions among humans and other elements of a system and the profession that applies theory, principle, data and other methods to design in order to optimize human well-being and overall system performance” 
