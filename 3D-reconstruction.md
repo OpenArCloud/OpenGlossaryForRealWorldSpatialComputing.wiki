@@ -1,0 +1,1 @@
+he process of capturing the shape and appearance of real objects. This process can be accomplished either by active or passive methods.If the model is allowed to change its shape in time, this is referred to as non-rigid or spatio-temporal reconstruction
