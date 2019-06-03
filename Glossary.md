@@ -349,13 +349,6 @@ The science of making measurements from photographs. It is used to create a 3-di
 
 [[Ready Player One]]
 
-[[Safety]]
-The condition of being protected from or unlikely to cause danger, risk, or injury. 
-(Oxford Dictionary)
-
-[[Safety in the Term of AR]]
-Users can get too immersed in an AR experience and can get distracted from/ignore real world hazards around them if not properly alerted. Think about where your app/experience is directing the user’s attention. 
-
 [[Screen door effect]] 
 Is a visual artifact that has a mesh-like appearance.  It occurs where visible gaps, appearing as fine lines, between pixels are seen on a display. These usually arise when viewing at close proximity. The artifcat becomes much less significant as display resolutions increase.
 
