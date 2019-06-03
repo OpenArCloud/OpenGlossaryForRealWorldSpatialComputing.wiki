@@ -4,6 +4,8 @@
 
 [[Open AR Cloud|Open AR Cloud]]
 
+[[Localization|Localization]]
+
 [[Digital Thread|Digital Thread]]
 
 [[Digital Transformation|Digital Transformation]]
