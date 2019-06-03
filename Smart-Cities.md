@@ -1,0 +1,1 @@
+Smart Cities use information and communication technology (ICT) to enhance livability, workability and sustainablility
