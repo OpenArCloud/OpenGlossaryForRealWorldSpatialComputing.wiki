@@ -169,42 +169,29 @@ In addition to terms (don't know who submitted them) under the section heading "
 [[Pose / GeoPose]]
  
 [[Occlusion]]
-When one object (3D or real world) blocks another object from a user’s field of view or camera perspective
  
 [[Spatial mapping]]
-The ability to create a 3D map of the environment and helps establish where assets can be placed.
 
 [[Anchors]]
-User-defined points of interest upon which AR objects are placed. Anchors are created and updated relative to real world geometry (planes, points, etc.) detected in the environment
  
 [[Light estimation]]
-The process that allows the AR device to estimate the environment's current lighting conditions for sharing AR assets appropriately
 
 [[Light field rendering]] 
-Light field rendering techniques focus on the reconstruction of complex lighting and material attributes from a set of input images rather than the exact reconstruction of geometric details. 
-The light field is a vector function that describes the amount of light flowing in every direction through every point in given space.
 
 [[SLAM]]
-Simultaneous Localisation and Mapping (SLAM) is a series of complex computations and algorithms which use sensor data to construct a map of an unknown environment while using it at the same time to identify where it is located. SLAM algorithms combine data from sensors to determine the position of each sensor OR process data received from it and build a map of the surrounding environment.
 
 [[ORB-SLAM]]
-A versatile and accurate SLAM solution for Monocular, Stereo and RGB-D cameras. It is able to compute in real-time the camera trajectory and a sparse 3D reconstruction of the scene in a wide variety of environments, ranging from small hand-held sequences of a desk to a car driven around several city blocks. It is able to close large loops and perform global relocalisation in real-time and from wide baselines. It includes an automatic and robust initialization from planar and non-planar scenes.
 
 [[Surface detection]]
-Developed for smartphones relies on algorithms, libraries, and drivers that combine specific feature sets and vision sensors on each device. Higher-end CV approaches can include infrared and LIDAR which send out a light beam and time its return to create a 3D map of real-world space.
 
 [[Layers]] 
-A shared open spatial web where any user can find content demands many new conventions of sorting.
 Users will need methods for filtering what they want to see follow or avoid in the AR society.
 
 [[Latency]]
-The delay between action and reaction. Having low latency is crucial when using a Head-mounted Display for AR. As you move your head, your HMD should display the resulting changes immediately.
 
 [[High Latency]]
-High Latency in AR can cause virtual content to be misaligned with real life features.
 
 [[Digital Twin]]
-A bridge between the physical and digital world. Simply put, a digital twin can be best described as a ‘Virtual model of a product, service or a process’.
 
 [[Snapping]]
 Refers to automatically aligning. Or referring to a guide.
