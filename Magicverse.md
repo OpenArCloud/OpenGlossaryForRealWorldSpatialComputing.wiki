@@ -1,0 +1,1 @@
+"The Magicverse is an Emergent System of Systems bridging the physical with the digital, in a large scale, persistent manner within a community of people." [source](https://www.magicleap.com/news/op-ed/magicverse)
