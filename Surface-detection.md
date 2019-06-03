@@ -1,0 +1,1 @@
+Developed for smartphones relies on algorithms, libraries, and drivers that combine specific feature sets and vision sensors on each device. Higher-end CV approaches can include infrared and LIDAR which send out a light beam and time its return to create a 3D map of real-world space.
