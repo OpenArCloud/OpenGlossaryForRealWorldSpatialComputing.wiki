@@ -116,7 +116,7 @@ In addition to terms (don't know who submitted them) under the section heading "
 
 [[Composed Scene]]
 
-[[Visual localization]] (as another sub-term in the broader "Localization" section)
+[[Visual localization]] 
 
 [[Indoor]]
 
