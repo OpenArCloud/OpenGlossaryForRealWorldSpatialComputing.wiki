@@ -1,1 +1,1 @@
-This typically refers to a real object that exists in the physical world and on or near which a digital object can be placed in the space using the target as positional placement.
+This typically refers to a real object that exists in the physical world and onto which or nearby a digital object can be placed in the space using the target as positional reference for placement.
