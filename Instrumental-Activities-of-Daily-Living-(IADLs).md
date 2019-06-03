@@ -1,0 +1,1 @@
+Instrumental Activities of Daily Living (IADLs) are activities related to independent living and are valuable for evaluating persons with early-stage disease, both to assess the level of disease and to determine the person's ability to care for himself or herself.
