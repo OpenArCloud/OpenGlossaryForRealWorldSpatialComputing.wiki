@@ -1,0 +1,1 @@
+Immersion is achieved by removing as many real world sensations as possible, and substituting these with the sensations provided by the techmnology.
