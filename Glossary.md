@@ -150,32 +150,23 @@ In addition to terms (don't know who submitted them) under the section heading "
 
 [[Bandwidth]] _(as in for connectivity) should be somehow related to latency (on which there is a lot to say)_
 
-[[Semantic segmentation]] _(From WG1 draft)_ 
-is a process performed on images to recognize and understand the image’s content at the pixel-level. (CP: doesn’t define what the terms “recognize” and “understand” mean)
+[[Semantic segmentation]]
 
-[[Scene segmentation]] _(From WG1 draft)
-The task of splitting a scene into its various object components.
+[[Scene segmentation]]
 
 [[Outside-in tracking]]
-using external cameras or sensors to detect motion and track positioning. This method offers more precision tracking, but a drawback is the external sensors lower the portability. Example: HTC Vive
  
 [[Inside-out tracking]]
-Uses cameras or sensors located within the device itself to track its position in the real world space. This method requires more hardware in the AR device, but offers more portability. Example – Microsoft HoloLens
  
 [[Breaking immersion]]
-When the sense of realism has been broken; in AR this is usually by an object behaving in a way that does not match our expectations.
- 
+
 [[Placing]]
-When the tracking of a digital object is fixed, or anchored, to a certain point in the real world.
  
 [[Scaling]]
-When a placed AR object changes size and/or dimension relative to the AR device's position. For example, when a user moves away or towards an AR object, it feels like the object is getting larger or smaller depending on the distance of the phone in relation to the object. AR objects further away from the phone look smaller and objects that are closer look larger. This should mimic the depth perception of human eyes.
  
 [[Feature points]]
-Visually distinct features in the environment, like the edge of a chair, a light switch on a wall, the corner of a table, or any other object that will stay visible and in the same consistent location during an AR experience
  
 [[Pose / GeoPose]]
-The position and orientation of any object in relation to the world around it. Everything has its own unique pose, from the AR device to the augmented 3D asset that is seen on the display.
  
 [[Occlusion]]
 When one object (3D or real world) blocks another object from a user’s field of view or camera perspective
