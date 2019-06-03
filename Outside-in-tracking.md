@@ -1,0 +1,1 @@
+This uses external cameras or sensors to detect motion and track positioning. The method offers more precision tracking, but a drawback is the external sensors limit mobility to a pre-defined space. Example: HTC Vive, Occulus Rift
