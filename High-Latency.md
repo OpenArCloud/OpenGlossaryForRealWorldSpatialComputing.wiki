@@ -1,0 +1,1 @@
+High Latency in AR can cause virtual content to be misaligned with real life features.
