@@ -1,0 +1,1 @@
+The task of splitting a scene into its various object components.
