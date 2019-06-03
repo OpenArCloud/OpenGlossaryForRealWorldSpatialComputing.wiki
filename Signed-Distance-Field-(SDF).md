@@ -1,0 +1,1 @@
+Signed-Distance Field is a precomputed representation of a font atlas that stores the glyph outlines implicitly. Distance fields are useful in a variety of graphics applications, including antialiasing, ray marching, and texture synthesis. Sometimes they are computed analytically from functions, but often they are generated from voxelized meshes or 2D bitmaps.
