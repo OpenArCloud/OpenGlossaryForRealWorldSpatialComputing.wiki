@@ -1,0 +1,3 @@
+A hologram is an image that appears to be three dimensional and which can be seen with the naked eye. Holography is the science and practice of making holograms. [Source](https://en.wikipedia.org/wiki/Holography)
+
+Later, [Microsoft recoined the term 'Hologram'](https://docs.microsoft.com/en-us/windows/mixed-reality/hologram) to describe digital objects being projected into and interacting with, your view of the real-world, effectively describing augmententation. 
