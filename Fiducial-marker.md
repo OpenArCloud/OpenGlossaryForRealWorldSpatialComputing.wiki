@@ -1,0 +1,1 @@
+Used as a fixed standard of reference for comparison or measurement
