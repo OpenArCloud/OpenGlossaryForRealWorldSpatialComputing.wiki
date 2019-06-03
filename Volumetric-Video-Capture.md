@@ -1,0 +1,1 @@
+Volumetric Video Capture is a technique that uses multiple cameras to capture 3D data of a physical location or performance in the form of volumetric video. It is the motion capture of photogrammetry and uses computer graphic imaging, computer vision, motion capture tracking techniques to generate volumetric data in 3D space.
