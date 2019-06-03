@@ -1,0 +1,1 @@
+Visually distinct features in the environment, like the edge of a chair, a light switch on a wall, the corner of a table, or any other object that will stay visible and in the same consistent location during an AR experience
