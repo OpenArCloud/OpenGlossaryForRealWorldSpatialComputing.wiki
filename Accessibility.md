@@ -1,0 +1,1 @@
+Provides access to a system or experience to all people, regardless of disability type or severity of impairment. When necessary, modifications should be considered to accommodate all major categories of disabilities: visual, hearing, motor, cognitive and emotional.
