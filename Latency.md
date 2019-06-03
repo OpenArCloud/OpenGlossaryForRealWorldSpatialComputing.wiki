@@ -1,0 +1,1 @@
+The delay between action and reaction. Having low latency is crucial when using a Head-mounted Display for AR. As you move your head, your HMD should display the resulting changes immediately.
