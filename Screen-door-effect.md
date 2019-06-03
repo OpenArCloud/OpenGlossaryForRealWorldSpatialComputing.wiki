@@ -1,0 +1,1 @@
+Is a visual artifact that has a mesh-like appearance. It occurs where visible gaps, appearing as fine lines, between pixels are seen on a display. These usually arise when viewing at close proximity. The artifcat becomes much less significant as display resolutions increase.
