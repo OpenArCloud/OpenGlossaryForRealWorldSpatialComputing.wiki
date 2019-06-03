@@ -1,0 +1,1 @@
+Constructivism is a theory, based on observation and scientific study, about how people learn. It describes how people construct their own understanding and knowledge of the world, through experiences and reflecting on those.
