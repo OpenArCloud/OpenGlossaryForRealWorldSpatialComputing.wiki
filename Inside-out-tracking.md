@@ -1,1 +1,2 @@
-Uses cameras or sensors located within the device itself to track its position in the real world space (e.g. cameras, accelerometers, magnetometers, gyropscopes etc..). This method requires more hardware in the AR device, but offers more portability. Example – Microsoft HoloLens, Microsoft MR, Occulus Quest
+Uses cameras or sensors located within the device itself to track its position in the real world space (e.g. cameras, accelerometers, magnetometers, gyropscopes etc..). This method requires more hardware in the AR device, but offers more portability as devices can be operated without being tethered to a computer. 
+Example – Microsoft HoloLens, Microsoft MR, Occulus Quest
