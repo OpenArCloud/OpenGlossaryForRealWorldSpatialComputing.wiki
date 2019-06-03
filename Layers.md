@@ -1,0 +1,1 @@
+A shared open spatial web where any user can find content demands many new conventions of sorting. Users will need methods for filtering what they want to see follow or avoid in the AR society.
