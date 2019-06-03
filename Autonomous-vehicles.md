@@ -1,0 +1,1 @@
+Vehicles capable of sensing their environment and navigating without human input.
