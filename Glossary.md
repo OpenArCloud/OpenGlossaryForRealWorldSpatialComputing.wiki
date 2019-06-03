@@ -2,6 +2,8 @@
 
 [[AR Cloud|AR Cloud]]
 
+[[Augmentation|Augmentation]]
+
 [[Open AR Cloud|Open AR Cloud]]
 
 [[Localization|Localization]]
