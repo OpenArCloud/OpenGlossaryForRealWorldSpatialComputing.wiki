@@ -1,0 +1,1 @@
+Allows users of all abilities to navigate, understand, and use your UI successfully.
