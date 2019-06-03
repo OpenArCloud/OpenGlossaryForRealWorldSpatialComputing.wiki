@@ -1,0 +1,1 @@
+When the tracking of a digital object is fixed, or anchored, to a certain point in the real world.
