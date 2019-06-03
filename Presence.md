@@ -1,0 +1,1 @@
+Presence indicates how much the user feels engaged with a virtual experience, how much they feel that experience as a real experience.
