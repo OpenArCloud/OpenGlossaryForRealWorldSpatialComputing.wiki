@@ -1,0 +1,1 @@
+Contextual inquiry is an interview method used to obtain information about the context of a given use case. The practice is to engage with users while they work naturally in their environment. Much can be observed about the user, both intended and unintended who may be affected by the augmentation, as well as physical characteristic and qualities of the environment itself.
