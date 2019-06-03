@@ -1,0 +1,1 @@
+Volumetric Video looks like standard video from a given viewpoint or projected onto a 2D surface, but exists volumetrically in 3D space. It is generally played back in a real-time game engine to produce a holographic effect in a virtual, mixed or augmented reality experience where it can be realistically viewed from any angle or location.
