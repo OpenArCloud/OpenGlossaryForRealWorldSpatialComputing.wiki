@@ -185,7 +185,6 @@ In addition to terms (don't know who submitted them) under the section heading "
 [[Surface detection]]
 
 [[Layers]] 
-Users will need methods for filtering what they want to see follow or avoid in the AR society.
 
 [[Latency]]
 
@@ -234,77 +233,40 @@ Users will need methods for filtering what they want to see follow or avoid in t
 [[Haptic]]
 
 [[Human Factors]]
-deal with trying to successfully engineer a system with the user and their needs in mind. The Human Factors and Ergonomics Society defines Human Factors as a “scientific discipline concerned with the understanding of interactions among humans and other elements of a system and the profession that applies theory, principle, data and other methods to design in order to optimize human well-being and overall system performance” 
-(Human Factors and Ergonomics Society, 2000) 
-Human Factors uses various methods to understand what the user needs from a system.  
 
 [[Human-centered design (HCD)]]
-is a term product creators use to describe a process of designing for people. HCD develops solutions to problems by involving the human perspective in all steps of the problem solving process. (4 fundamental principles of HCD)
-- Focus upon the people
-- Find the right problem
-- Think of everything as a system
-- Always test your design decisions
 
 [[Instrumental Activities of Daily Living (IADLs)]]
-are activities related to independent living and are valuable for evaluating persons with early-stage disease, both to assess the level of disease and to determine the person's ability to care for himself or herself.
 
 [[Immersion]]
-is achieved by removing as many real world sensations as possible, and substituting these with the sensations provided by the techmnology.
 
 [[Inclusion]]
-ensures that we understand and account for diverse user needs, and make no assumptions about an average user. That we are designing for differences in:
-- Access to information and technology
-- Language and cultural understanding
-- Socio-economic standing
-- Age, gender, and identity
-- Experience and ability
-- Location
 
 [[Journey Map (User Journey Map)]]
-is a visualization of an individual’s relationships with a product/experience/brand over time and across different channels.
-While user journey maps come in all shapes and formats, commonly it’s represented as a timeline of all touch points between a user and a product. This timeline contains information about all channels that users use to interact wiht a product.
-User Journey maps are an excellent tool for UX designers because they visualize how a user interacts with a product/experience and allows creatives to see a product/experience form a user’s perspective/point of view. This fosters a more user-centric approach to product design, which ultimately lead to better user experience.
 
 [[Hologram, Holographic]] 
-A 3-dimensional data set that is either animated or volumetrically captured intended to mimic reality.  It is a visual phenomenon experienced through a special holographic projector or is played via in a real-time game engine and displayed in a virtual, mixed or augmented reality experience be realistically viewed from any angle or location.
 
 [[Mental Model]]
-A mental model is a way to enhance your cognitive apparatus in order to make more intelligent and strategic decisions. (Why Model)
 
 [[Multisensory Experience]]
 
-[[Personas]] are fictional characters, which you create based upon your research (user research) in order to represent the different user types that might be used in a similar way. Personas can support achieving the goal of creating a good user experience for the target user group.
+[[Personas]]
 
 [[Photogrammetry]]
-The science of making measurements from photographs. It is used to create a 3-dimensional model of a real-world object or scene from a series of 2 dimensional images. If the scale of the image is known, the distance between two points that lie on a plane parallel to the photographic image plane, can be determined by measuring their distance on the image.
 
 [[Presence]] indicates how much the user feels engaged with a virtual experience, how much they feel that experience as a real experience.
 
 [[Ready Player One]]
 
 [[Screen door effect]] 
-Is a visual artifact that has a mesh-like appearance.  It occurs where visible gaps, appearing as fine lines, between pixels are seen on a display. These usually arise when viewing at close proximity. The artifcat becomes much less significant as display resolutions increase.
 
-[[SDF]]
-Signed-Distance Field, which is a precomputed representation of a font atlas that stores the glyph outlines implicitly. Distance fields are useful in a variety of graphics applications, including antialiasing, ray marching, and texture synthesis. Sometimes they are computed analytically from functions, but often they are generated from voxelized meshes or 2D bitmaps.
+[[Signed-Distance Field (SDF)]]
 
 [[Smart Cities]]
-use information and communication technology (ICT) to enhance livaiblity, workability and sustainablility 
 
 [[Tag-along]]
-is a behavioral concept that can be added to holograms, including billboarded objects. This interaction is a more natural and friendly way of achieving the effect of head-locked content. A tag-along object attempts to never leave the user's view. This allows the user to freely interact with what is front of them while also still seeing the holograms outside their direct view. [ [from Microsoft Hololens Documentation](https://docs.microsoft.com/en-us/windows/mixed-reality/billboarding-and-tag-along)]
 
 [[Task analysis]]
-The process of learning about users by observing them in action to understand in detail how they perform their tasks and achieve their intended goals.
-Tasks analysis helps identify the tasks that your website, application and experience must support and can also help you refine or re-define your site's/experience navigation or search by determining the appropriate content scope 
-Purpose of Task Analysis are? (content from Book User and Task Analysis for Interface Design, JoAnn Hackos and Janice Redish)
-- What your users’ goals are; what they are trying to achieve
-- What users actually do to achieve those goals
-- What experiences (personal, social and cultural) users bring to the tasks
-- How users are influenced by their physical environment
-- How users’ previous knowledge and experience influence:
--	How they think about their work
--	The workflow they follow to perform their tasks
 
 [[Tesla Suit]]
 
