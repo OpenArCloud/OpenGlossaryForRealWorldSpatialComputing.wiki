@@ -117,153 +117,145 @@ In addition to terms (don't know who submitted them) under the section heading "
 
 -	In Digital Life (IDL)
 
-[[Composed Scene]]
-
-[[Visual localization]] 
-
-[[Indoor]]
-
-[[Indoor Localization]]
-
-[[Outdoor]]
-
-[[Urban Canyon]] (as a subtype of both indoor and outdoor types of spaces)
-
-[[Private Digital Model]]
-
-[[Visual Inertial Odometry (VIO)]] _(linked to the page already listed above)_
-
-[[Scene Parsing]] _(Is this different from scene segmentation?)_
-
-[[Real World Target]]
-
-[[Edge Computing]]
-
-[[Decentralized or distributed spatial index]] _(Are they different and if so, how?)_
-
-[[Decentralized or distributed processing, data storage]]
-
-[[Spatial History or Spatial Memory]]
-
-[[Geospatial Anchors]] _(should be with Spatial Anchors section in Michael's list)_
-
-[[Geographic coverage]] (e.g., of a network for connectivity)
-
-[[Bandwidth]] _(as in for connectivity) should be somehow related to latency (on which there is a lot to say)_
-
-[[Semantic segmentation]]
-
-[[Scene segmentation]]
-
-[[Outside-in tracking]]
- 
-[[Inside-out tracking]]
- 
-[[Breaking immersion]]
-
-[[Placing]]
- 
-[[Scaling]]
- 
-[[Feature points]]
- 
-[[Pose / GeoPose]]
- 
-[[Occlusion]]
- 
-[[Spatial mapping]]
-
-[[Anchors]]
- 
-[[Light estimation]]
-
-[[Light field rendering]] 
-
-[[SLAM]]
-
-[[ORB-SLAM]]
-
-[[Surface detection]]
-
-[[Layers]] 
-
-[[Latency]]
-
-[[High Latency]]
-
-[[Digital Twin]]
-
-[[Snapping]]
-
-[[Guides]]:
-
-[[Spatial Sound/Audio]]
-
-[[Black Mirror Scenario]]
-
-[[Hyper Reality]]
-
-[[Eye Tracking]]
-
-[[Facial Tracking]]
-
 [[3D reconstruction]]
 
-[[Autonomous vehicles]]
+[[Accessibility ]]
 
 [[Accessible design]]
 
-[[Accessibility ]]
+[[Anchors]]
+
+[[Autonomous vehicles]]
+
+[[Bandwidth]] _(as in for connectivity) should be somehow related to latency (on which there is a lot to say)_
 
 [[Barrier]]
 
 [[Billboarding]]
 
+[[Black Mirror Scenario]]
+
+[[Breaking immersion]]
+
+[[Composed Scene]]
+
 [[Constructivism]] 
 
 [[Contextual inquiry]] 
 
-[[The Curb-Cut Effect]]
+[[Decentralized or distributed processing, data storage]]
+
+[[Decentralized or distributed spatial index]] _(Are they different and if so, how?)_
+
+[[Digital Twin]]
 
 [[Disability]]
 
+[[Edge Computing]]
+
 [[Embodiment]]
+
+[[Eye Tracking]]
+
+[[Facial Tracking]]
+
+[[Feature points]]
 
 [[Fiducial marker]]
 
+[[Geographic coverage]] (e.g., of a network for connectivity)
+
+[[Geospatial Anchors]] _(should be with Spatial Anchors section in Michael's list)_
+
+[[Guides]]
+
 [[Haptic]]
+
+[[High Latency]]
+
+[[Hologram, Holographic]] 
 
 [[Human Factors]]
 
 [[Human-centered design (HCD)]]
 
-[[Instrumental Activities of Daily Living (IADLs)]]
+[[Hyper Reality]]
 
 [[Immersion]]
 
 [[Inclusion]]
 
+[[Indoor Localization]]
+
+[[Indoor]]
+
+[[Inside-out tracking]]
+
+[[Instrumental Activities of Daily Living (IADLs)]]
+
 [[Journey Map (User Journey Map)]]
 
-[[Hologram, Holographic]] 
+[[Latency]]
+
+[[Layers]] 
+
+[[Light estimation]]
+
+[[Light field rendering]] 
 
 [[Mental Model]]
 
 [[Multisensory Experience]]
 
+[[Occlusion]]
+
+[[ORB-SLAM]]
+
+[[Outdoor]]
+
+[[Outside-in tracking]]
+
 [[Personas]]
 
 [[Photogrammetry]]
 
+[[Placing]]
+
+[[Pose / GeoPose]]
+
 [[Presence]] 
+
+[[Private Digital Model]]
 
 [[Ready Player One]]
 
+[[Real World Target]]
+
+[[Scaling]]
+
+[[Scene Parsing]] _(Is this different from scene segmentation?)_
+
+[[Scene segmentation]]
+
 [[Screen door effect]] 
+
+[[Semantic segmentation]]
 
 [[Signed-Distance Field (SDF)]]
 
+[[SLAM]]
+
 [[Smart Cities]]
+
+[[Snapping]]
+
+[[Spatial History or Spatial Memory]]
+
+[[Spatial mapping]]
+
+[[Spatial Sound/Audio]]
+
+[[Surface detection]]
 
 [[Tag-along]]
 
@@ -271,30 +263,38 @@ In addition to terms (don't know who submitted them) under the section heading "
 
 [[Tesla Suit]]
 
+[[The Curb-Cut Effect]]
+
 [[Transformative Technologies]] 
 
 [[Unity]]
+
+[[Urban Canyon]] (as a subtype of both indoor and outdoor types of spaces)
 
 [[Usability]]
 
 [[Use Case]]
 
-[[User/End User]]
-
 [[User Experience (UX)]]
 
 [[User Flow]]
 
-[[User Interface]]
-
 [[User Interface Design]]
+
+[[User Interface]]
 
 [[User Research]]
 
+[[User/End User]]
+
 [[Vergence-accommodation conflict]]
 
-[[Volumetric Video]]
+[[Visual Inertial Odometry (VIO)]] _(linked to the page already listed above)_
+
+[[Visual localization]] 
 
 [[Volumetric Video Capture]]
+
+[[Volumetric Video]]
 
 [[VR/AR/MR/XR]]
