@@ -1,0 +1,1 @@
+A mental model is a way to enhance your cognitive apparatus in order to make more intelligent and strategic decisions.
