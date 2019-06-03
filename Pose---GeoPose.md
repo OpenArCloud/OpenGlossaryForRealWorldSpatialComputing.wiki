@@ -1,0 +1,1 @@
+The position and orientation of any object in relation to the world around it. Everything has its own unique pose, from the AR device to the augmented 3D asset that is seen on the display.
