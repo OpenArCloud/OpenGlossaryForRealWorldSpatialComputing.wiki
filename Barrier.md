@@ -1,4 +1,4 @@
-Disability Barriers The social model of disability suggests disability is caused by the way society is organized, rather than by a person’s impairment. This model suggests barriers in society are created by ableism. When barriers are removed, people with disabilities can be independent and equal in society. There are three main types of barriers:
+The social model of disability suggests it is caused by the way society is organized, rather than by a person’s impairment. This model suggests barriers in society are created by ableism. When barriers are removed, people with disabilities can be independent and equal in society. There are three main types of barriers:
 
 **Attitudinal barriers** are created by people who see only disability when associating with people with disabilities in some way. These attitudinal barriers can be witnessed through bullying, discrimination, and fear. These barriers include low expectations of people with disabilities. These barriers contribute to all other barriers.[5][6][7] Attitudes towards people with disabilities in low and middle-income countries can be even more extreme.[8]
 
