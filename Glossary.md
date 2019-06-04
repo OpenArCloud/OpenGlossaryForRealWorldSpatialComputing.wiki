@@ -108,6 +108,7 @@ like, “the group will try to create:”
 Existing glossaries published with a "VR angle":
 - https://imm3rsive.com/en/glossary/
 - http://www.vrglossary.org/
+- https://www.holo-light.com/technology/glossary.html
 
 ## 3. Terms to Be Reviewed/Placed by Glossary editors in Appropriate Category:
 
