@@ -1,0 +1,1 @@
+Synonymous for a layered digital twin of the world. Compare to [MirrorWorld](https://github.com/OpenArCloud/OpenGlossaryForRealWorldSpatialComputing/wiki/MirrorWorld) and [MagicVerse](https://github.com/OpenArCloud/OpenGlossaryForRealWorldSpatialComputing/wiki/Magicverse). 
