@@ -192,6 +192,8 @@ In addition to terms (don't know who submitted them) under the section heading "
 
 [[Inside-out tracking]]
 
+[[Instance Segmentation]]
+
 [[Instrumental Activities of Daily Living (IADLs)]]
 
 [[Journey Map (User Journey Map)]]
